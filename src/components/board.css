@@ -1,0 +1,115 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.endTag {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    font-size: 3rem;
+    font-weight: bold;
+    color: #776e65;
+}
+
+.score-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.current-score, .best-score {
+    background: #bbada0;
+    padding: 1rem 2rem 1rem 2rem;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.current-score-label, .best-score-label {
+    color: #eee4cf;
+    font-weight: bold;
+}
+
+.current-score-value, .best-score-value {
+    color: white;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.board {
+    height: 500px;
+    width: 500px;
+    border-radius: 5px;
+    border: 10px solid #bbada0;
+}
+
+.board-row {
+    display: flex;
+}
+
+.square {
+    box-sizing: border-box;
+    width: 125px;
+    height: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+    border: 10px solid #bbada0;
+    background: #cdc1b4;
+    color: rgb(255, 255, 255);
+}
+
+#square-2 {
+    background: #eee4da;
+    color: #776e65;
+}
+
+#square-4 {
+    background: #ede0c8;
+    color: #776e65;
+}
+
+#square-8 {
+    background: #f2b179;
+    color: #f9f6f2;
+}
+
+#square-16 {
+    background: #f59563;
+    color: #f9f6f2;
+}
+
+#square-32 {
+    background: #f67c5f;
+    color: #f9f6f2;
+}
+
+#square-64 {
+    background: #f65e3b;
+    color: #f9f6f2;
+}
+
+#square-128, #square-256, #square-512, #square-1024, #square-2048 {
+    background: #edcf72;
+    color: #f9f6f2;
+    
+}
+
+.newGameButton {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    background: #8f7a66;
+    border: none;
+    cursor: pointer;
+    padding: 1rem;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
